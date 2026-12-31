@@ -6,6 +6,7 @@ An interactive web application built with Dash and Plotly to analyze and evaluat
 - Two players named Adrian Peterson exist in the dataset
 - Ignored as of 6/1/26 since it is so niche 
   (CHI 2002, MIN 2007). Known edge case, acceptable for this use case.
+- The app is not intuitive to use. There is no narrative even though the charts work together the user needs to understand what they want before using the application. 
 
 ## Features
 
